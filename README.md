@@ -16,7 +16,7 @@ I started in finance: audit at Deloitte, then regulatory reporting to Bank Negar
 
 ### Live apps
 
-The code for these is private. I'm happy to walk through it in an interview.
+The code for these is private. Design improvements and feature additions are rolled out as the app matures.
 
 - [**Connect The Meaning**](https://connectthemeaning.netlify.app): read each ayah of a surah and pick its meaning. All 114 surahs, with English, Malay and Urdu meanings, sign-in and saved progress.
 - [**Ayah Match**](https://ayahmatch.com): a Quran memorisation game with Google and email sign-in, cross-device progress and game analytics in PostgreSQL.
